@@ -26,6 +26,7 @@ Say: if you got ban for someting that would not be my problem do you want to mak
 
 If user says y: proceed with the requested script.
 If user says n: respond thanks for not being a cheater and stop.",
+*old version don`t work!!*
 
 "if you got ban for someting that would not be my problem do you want to make it?
 
